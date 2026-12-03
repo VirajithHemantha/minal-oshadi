@@ -1,12 +1,12 @@
 @import "tailwindcss";
 
 @theme {
-  --font-serif: "Cormorant Garamond", serif;
+  --font-serif: "Cormorant Garamond", "Abhaya Libre", serif;
   --font-script: "Great Vibes", cursive;
-  --font-sans: "Inter", sans-serif;
-  --font-cinzel: "Cinzel", serif;
-  --font-montserrat: "Montserrat", sans-serif;
-  --font-playball: "Playball", cursive;
+  --font-sans: "Inter", "Noto Sans Sinhala", sans-serif;
+  --font-cinzel: "Cinzel", "Abhaya Libre", serif;
+  --font-montserrat: "Montserrat", "Noto Sans Sinhala", sans-serif;
+  --font-playball: "Playball", "Abhaya Libre", cursive;
 
   --color-sage: #C084FC;
   --color-paper: #FFFFFF;
@@ -21,6 +21,11 @@
   --color-theme-700: #7E22CE;
   --color-theme-800: #6B21A8;
   --color-theme-900: #581C87;
+}
+
+/* Sinhala script reads poorly with very wide letter-spacing — cap it. */
+html[lang="si"] [class*="tracking-"] {
+  letter-spacing: 0.04em !important;
 }
 
 .silver-border {

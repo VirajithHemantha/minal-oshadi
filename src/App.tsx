@@ -5,7 +5,7 @@ import { Sparkles, MapPin, Calendar, Clock } from "lucide-react";
 /**
  * Template: Lavender Orchid
  * Premium White & Purple Wedding Invitation
- * Names: Kavindu & Sanduni
+ * Names: Minal & Oshadi (Sinhala)
  * Background: White
  * Accents: Purple / Lavender
  */
@@ -142,7 +142,7 @@ function FloatingPetals({ disabled = false, vibrant = false }: { disabled?: bool
 }
 
 function CountdownTimer() {
-  const targetDate = new Date("April 3, 2027 10:00:00").getTime();
+  const targetDate = new Date("March 12, 2027 10:00:00").getTime();
   const [timeLeft, setTimeLeft] = useState(targetDate - Date.now());
 
   React.useEffect(() => {
@@ -158,10 +158,10 @@ function CountdownTimer() {
   const seconds = Math.floor((timeLeft % (1000 * 60)) / 1000);
 
   const stats = [
-    { label: "Days", value: days },
-    { label: "Hours", value: hours },
-    { label: "Minutes", value: minutes },
-    { label: "Seconds", value: seconds },
+    { label: "දින", value: days },
+    { label: "පැය", value: hours },
+    { label: "මිනිත්තු", value: minutes },
+    { label: "තත්පර", value: seconds },
   ];
 
   return (
@@ -387,11 +387,11 @@ export default function WeddingInvitation() {
                 className="group relative flex flex-col items-center gap-4 bg-white/95 backdrop-blur-md border border-white/60 px-14 py-6 rounded-full text-stone-800 shadow-[0_20px_40px_-10px_rgba(0,0,0,0.12)] transition-all duration-500 hover:shadow-purple-200/30"
               >
                 <span className="font-cinzel text-sm tracking-[0.6em] uppercase font-bold bg-gradient-to-r from-theme-700 to-theme-900 bg-clip-text text-transparent">
-                  Open Invitation
+                  ආරාධනාව විවෘත කරන්න
                 </span>
                 <div className="w-10 h-[1.5px] bg-gradient-to-r from-purple-300 via-fuchsia-300 to-violet-300 group-hover:w-20 transition-all duration-500" />
                 <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-stone-400 animate-pulse">
-                  Tap to Reveal
+                  විවෘත කිරීමට ස්පර්ශ කරන්න
                 </span>
               </motion.button>
             </motion.div>
@@ -399,7 +399,7 @@ export default function WeddingInvitation() {
             {/* Monogram with color accent */}
             <div className="absolute top-12 left-1/2 -translate-x-1/2 z-10 pointer-events-none">
               <p className="font-cinzel text-[11px] tracking-[0.8em] font-bold uppercase flex flex-col items-center gap-3">
-                <span className="bg-gradient-to-r from-purple-500 via-fuchsia-400 to-violet-500 bg-clip-text text-transparent opacity-80">K & S</span>
+                <span className="bg-gradient-to-r from-purple-500 via-fuchsia-400 to-violet-500 bg-clip-text text-transparent opacity-80">මි & ඕ</span>
                 <span className="h-px w-8 bg-gradient-to-r from-transparent via-stone-300 to-transparent" />
               </p>
             </div>
@@ -420,7 +420,7 @@ export default function WeddingInvitation() {
               className="fixed top-6 right-6 z-50 bg-white/90 backdrop-blur-md p-3 rounded-full shadow-xl border-2 border-theme-400/40 text-theme-800 hover:bg-theme-50 transition-all hover:scale-110"
             >
               <div className="flex flex-col items-center">
-                <div className="text-[8px] uppercase tracking-widest font-bold">Close</div>
+                <div className="text-[8px] uppercase tracking-widest font-bold">වසන්න</div>
               </div>
             </motion.button>
 
@@ -447,7 +447,7 @@ export default function WeddingInvitation() {
                     transition={{ delay: 1, duration: 0.8 }}
                     className="font-playball text-[11cqw] text-theme-900 leading-[1.1]"
                   >
-                    Kavindu
+                    මිනාල්
                   </motion.h1>
                   <motion.div
                     initial={{ scale: 0 }}
@@ -463,7 +463,7 @@ export default function WeddingInvitation() {
                     transition={{ delay: 1.4, duration: 0.8 }}
                     className="font-playball text-[11cqw] text-theme-900 leading-[1.1]"
                   >
-                    Sanduni
+                    ඕෂදි
                   </motion.h1>
 
                   <motion.div
@@ -472,14 +472,14 @@ export default function WeddingInvitation() {
                     transition={{ delay: 1.8, duration: 1 }}
                     className="mt-[5cqw] flex flex-col items-center w-full"
                   >
-                    <p className="text-[2.2cqw] uppercase tracking-[0.5em] text-stone-700 font-bold">Please join us</p>
+                    <p className="text-[2.2cqw] uppercase tracking-[0.5em] text-stone-700 font-bold">ශුභ මංගල්‍යය</p>
                     <div className="flex items-center justify-center gap-[2cqw] my-[3.5cqw] opacity-70 w-3/4">
                       <div className="h-px w-full bg-gradient-to-r from-transparent to-theme-400" />
                       <div className="w-[1.2cqw] h-[1.2cqw] rotate-45 bg-theme-500 shrink-0" />
                       <div className="h-px w-full bg-gradient-to-l from-transparent to-theme-400" />
                     </div>
-                    <p className="font-cinzel text-[3.6cqw] text-stone-700 tracking-[0.25em] font-bold">2027.04.03</p>
-                    <p className="font-cinzel text-[1.9cqw] text-theme-600 tracking-[0.2em] uppercase font-bold mt-[1cqw]">Rimakvin River Edge Resort & Banquet</p>
+                    <p className="font-cinzel text-[3.6cqw] text-stone-700 tracking-[0.25em] font-bold">2027.03.12</p>
+                    <p className="font-cinzel text-[2.4cqw] text-theme-600 tracking-[0.1em] font-bold mt-[1cqw]">Crown Regency, බදුල්ල</p>
                   </motion.div>
                 </motion.div>
               </div>
@@ -490,7 +490,7 @@ export default function WeddingInvitation() {
                 transition={{ delay: 2.2, duration: 1 }}
                 className="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2 cursor-pointer z-20 group"
               >
-                <span className="text-[8px] md:text-[9px] uppercase tracking-widest text-white/80 font-bold group-hover:text-white transition-colors">Begin</span>
+                <span className="text-[8px] md:text-[9px] uppercase tracking-widest text-white/80 font-bold group-hover:text-white transition-colors">පහළට</span>
                 <div className="w-px h-10 md:h-12 relative overflow-hidden bg-stone-200">
                   <motion.div
                     animate={{ y: [-40, 60] }}
@@ -525,14 +525,14 @@ export default function WeddingInvitation() {
                     <div className="flex items-center gap-3 md:gap-5">
                       <span className="h-px w-8 md:w-16 bg-gradient-to-r from-transparent to-theme-400" />
                       <span className="font-cinzel text-[9px] md:text-[11px] uppercase tracking-[0.6em] md:tracking-[0.8em] text-theme-500 font-semibold pl-[0.6em]">
-                        The Wedding
+                        විවාහ මංගල්‍යය
                       </span>
                       <span className="h-px w-8 md:w-16 bg-gradient-to-l from-transparent to-theme-400" />
                     </div>
 
                     {/* Script title */}
                     <h2 className="font-playball text-[2.6rem] sm:text-5xl md:text-7xl text-theme-800 leading-tight mt-4 md:mt-6 drop-shadow-[0_2px_10px_rgba(168,85,247,0.15)]">
-                      Wedding Celebration
+                      ශුභ මංගල්‍යය
                     </h2>
 
                     {/* Diamond ornament */}
@@ -544,10 +544,10 @@ export default function WeddingInvitation() {
 
                     {/* Invitation line */}
                     <p className="font-serif italic text-lg md:text-2xl text-stone-600 leading-relaxed tracking-wide">
-                      You are cordially invited to
+                      අපගේ විවාහ මංගල්‍යයට ඔබට
                       <br />
                       <span className="not-italic font-cinzel text-[11px] md:text-sm uppercase tracking-[0.5em] text-theme-600 font-semibold inline-block mt-2 md:mt-3 pl-[0.5em]">
-                        celebrate the union of
+                        ගෞරවයෙන් ආරාධනා කරමු
                       </span>
                     </p>
                   </div>
@@ -565,7 +565,7 @@ export default function WeddingInvitation() {
                   <div className="relative bg-white/90 p-2.5 md:p-3 rounded-[2rem] border border-theme-200 shadow-[0_20px_50px_-20px_rgba(75,85,99,0.45)]">
                     <InviteImage
                       src={brideGroomImage}
-                      alt="Bride and groom wedding illustration"
+                      alt="මනාලයා සහ මනාලිය"
                       loading="eager"
                       className="w-[200px] h-[240px] md:w-[270px] md:h-[320px] object-cover rounded-[1.6rem] border border-theme-100"
                     />
@@ -574,7 +574,7 @@ export default function WeddingInvitation() {
 
                 <div className="relative w-full flex flex-col md:flex-row items-center justify-center md:items-stretch gap-6 md:gap-10 my-12 md:my-20 z-10 px-2 lg:px-8">
 
-                  {/* Kavindu's Card */}
+                  {/* Groom's Card */}
                   <motion.div
                     initial={{ opacity: 0, x: -30, y: 20 }}
                     whileInView={{ opacity: 1, x: 0, y: 0 }}
@@ -584,11 +584,9 @@ export default function WeddingInvitation() {
                     <div className="absolute inset-2 border-[1.5px] border-theme-300/70 rounded-tl-[90px] rounded-br-[90px] md:rounded-tl-[120px] md:rounded-br-[120px] pointer-events-none shadow-[inset_0_0_15px_rgba(192,132,252,0.1)]" />
                     <div className="absolute inset-0 opacity-[0.02] paper-grain pointer-events-none" />
                     <div className="relative z-10 space-y-4 py-8 md:py-12">
-                      <div className="space-y-2">
-                        <p className="text-[7px] md:text-[8px] uppercase tracking-[0.4em] font-bold text-stone-400">Beloved son of</p>
-                        <p className="text-xs md:text-sm font-cinzel text-stone-600 tracking-wide leading-relaxed">Mr. Thilak Kellapatha<br />& Mrs. Jeewani Hewage</p>
-                      </div>
-                      <h3 className="text-5xl md:text-7xl font-playball text-theme-800 group-hover:scale-110 transition-transform duration-700 pt-6 drop-shadow-sm">Kavindu</h3>
+                      <p className="text-[10px] md:text-xs tracking-[0.2em] font-bold text-theme-500">මනාලයා</p>
+                      <h3 className="text-3xl md:text-4xl font-playball text-theme-800 group-hover:scale-105 transition-transform duration-700 leading-snug drop-shadow-sm">මිනාල් ටානීෂ<br />ධර්මසිරි</h3>
+                      <p className="text-xs md:text-sm font-cinzel text-stone-600 leading-relaxed pt-2">සුමිත් ධර්මසිරි මහතාගේ<br />පුත්‍රයා</p>
                     </div>
                   </motion.div>
 
@@ -607,7 +605,7 @@ export default function WeddingInvitation() {
                     <div className="hidden md:block w-px h-32 bg-gradient-to-b from-theme-300 to-transparent" />
                   </div>
 
-                  {/* Sanduni's Card - Offset structurally on desktop */}
+                  {/* Bride's Card - Offset structurally on desktop */}
                   <motion.div
                     initial={{ opacity: 0, x: 30, y: 20 }}
                     whileInView={{ opacity: 1, x: 0, y: 0 }}
@@ -618,11 +616,9 @@ export default function WeddingInvitation() {
                     <div className="absolute inset-2 border-[1.5px] border-theme-300/70 rounded-tr-[90px] rounded-bl-[90px] md:rounded-tr-[120px] md:rounded-bl-[120px] pointer-events-none shadow-[inset_0_0_15px_rgba(192,132,252,0.1)]" />
                     <div className="absolute inset-0 opacity-[0.02] paper-grain pointer-events-none" />
                     <div className="relative z-10 space-y-4 py-8 md:py-12">
-                      <div className="space-y-2">
-                        <p className="text-[7px] md:text-[8px] uppercase tracking-[0.4em] font-bold text-stone-400">Beloved daughter of</p>
-                        <p className="text-xs md:text-sm font-cinzel text-stone-600 tracking-wide leading-relaxed">Mr. Westan Jayarathne<br />& Mrs. Srima Rajapaksha</p>
-                      </div>
-                      <h3 className="text-5xl md:text-7xl font-playball text-theme-800 group-hover:scale-110 transition-transform duration-700 pt-6 drop-shadow-sm">Sanduni</h3>
+                      <p className="text-[10px] md:text-xs tracking-[0.2em] font-bold text-theme-500">මනාලිය</p>
+                      <h3 className="text-3xl md:text-4xl font-playball text-theme-800 group-hover:scale-105 transition-transform duration-700 leading-snug drop-shadow-sm">ආර්. එම්. ඕෂදි<br />ලක්ෂිකා</h3>
+                      <p className="text-xs md:text-sm font-cinzel text-stone-600 leading-relaxed pt-2">ආර්. එම්. සිසිර අශෝක මහතාගේ<br />දියණිය</p>
                     </div>
                   </motion.div>
                 </div>
@@ -639,9 +635,10 @@ export default function WeddingInvitation() {
                   <div className="flex flex-col md:flex-row items-center justify-center gap-12 md:gap-32 text-center w-full max-w-4xl px-4">
                     <div className="flex flex-col items-center flex-1">
                       <Calendar className="w-6 h-6 md:w-8 md:h-8 text-theme-500 mb-4 opacity-80" />
-                      <p className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] md:tracking-[0.4em] text-stone-400 font-bold mb-3">The Date</p>
-                      <p className="font-cinzel text-xl md:text-3xl text-theme-900 tracking-widest font-bold whitespace-nowrap">2027.04.03</p>
-                      <p className="font-cinzel text-lg md:text-xl text-theme-600 tracking-[0.3em] font-normal mt-2">MONDAY</p>
+                      <p className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] md:tracking-[0.4em] text-stone-400 font-bold mb-3">📅 දිනය</p>
+                      <p className="font-cinzel text-xl md:text-3xl text-theme-900 tracking-widest font-bold whitespace-nowrap">2027.03.12</p>
+                      <p className="font-cinzel text-sm md:text-base text-theme-600 font-normal mt-2">2027 මාර්තු මස 12 වන දින</p>
+                      <p className="font-cinzel text-sm md:text-base text-theme-600 font-bold mt-1">සිකුරාදා</p>
                     </div>
 
                     <div className="hidden md:flex flex-col items-center gap-3">
@@ -658,13 +655,13 @@ export default function WeddingInvitation() {
 
                     <div className="flex flex-col items-center flex-1">
                       <Clock className="w-6 h-6 md:w-8 md:h-8 text-theme-500 mb-4 opacity-80" />
-                      <p className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] md:tracking-[0.4em] text-stone-400 font-bold mb-3">The Time</p>
-                      <p className="font-cinzel text-xl md:text-3xl text-theme-900 tracking-widest font-bold whitespace-nowrap">10:00 AM</p>
-                      <p className="font-cinzel text-xs md:text-sm text-theme-600 tracking-[0.2em] mt-3 uppercase">To 03:00 PM</p>
+                      <p className="text-[9px] md:text-[10px] uppercase tracking-[0.3em] md:tracking-[0.4em] text-stone-400 font-bold mb-3">🕙 වේලාව</p>
+                      <p className="font-cinzel text-xl md:text-3xl text-theme-900 tracking-widest font-bold whitespace-nowrap">පෙ.ව. 10.00</p>
+                      <p className="font-cinzel text-sm md:text-base text-theme-600 mt-3">සිට ප.ව. 6.00 දක්වා</p>
                     </div>
                   </div>
 
-                  {/* Poruwa Ceremony Highlight */}
+                  {/* Poruwa Notice */}
                   <motion.div
                     initial={{ opacity: 0, scale: 0.95 }}
                     whileInView={{ opacity: 1, scale: 1 }}
@@ -677,16 +674,16 @@ export default function WeddingInvitation() {
                     </div>
 
                     <div className="space-y-4 flex flex-col items-center">
-                      <p className="text-[10px] md:text-[12px] uppercase tracking-[0.5em] text-stone-400 font-bold">Auspicious Ceremony</p>
-                      <h4 className="font-cinzel text-2xl md:text-4xl text-theme-900 tracking-[0.3em] font-bold drop-shadow-sm px-4 text-center">PORUWA CEREMONY</h4>
+                      <h4 className="font-cinzel text-2xl md:text-3xl text-theme-900 font-bold drop-shadow-sm px-4 text-center">පෝරුවේ චාරිත්‍ර නැත.</h4>
+                    </div>
 
-                      <div className="flex items-center gap-6 mt-6">
-                        <div className="w-12 md:w-20 h-[1.5px] bg-gradient-to-r from-transparent to-theme-300" />
-                        <div className="flex flex-col items-center">
-                          <p className="font-cinzel text-xl md:text-2xl text-theme-700 font-bold tracking-[0.2em]">10:15 AM</p>
-                          <p className="text-[8px] md:text-[9px] uppercase tracking-[0.3em] text-theme-400 font-bold mt-1">Onwards</p>
-                        </div>
-                        <div className="w-12 md:w-20 h-[1.5px] bg-gradient-to-l from-transparent to-theme-300" />
+                    {/* Contact */}
+                    <div className="mt-12 flex flex-col items-center gap-3">
+                      <p className="text-[11px] md:text-[13px] tracking-[0.2em] text-stone-400 font-bold">📞 විමසීම් සඳහා</p>
+                      <div className="flex flex-col sm:flex-row items-center gap-3 sm:gap-6">
+                        <a href="tel:0767820849" className="font-cinzel text-lg md:text-xl text-theme-700 font-bold tracking-[0.1em] hover:text-theme-900 transition-colors">076 782 0849</a>
+                        <span className="hidden sm:block w-1.5 h-1.5 rotate-45 bg-theme-300" />
+                        <a href="tel:0760217891" className="font-cinzel text-lg md:text-xl text-theme-700 font-bold tracking-[0.1em] hover:text-theme-900 transition-colors">076 021 7891</a>
                       </div>
                     </div>
 
@@ -716,7 +713,7 @@ export default function WeddingInvitation() {
                 >
                   {/* Watermark text */}
                   <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-playball text-[12vw] md:text-[140px] text-theme-100/50 whitespace-nowrap pointer-events-none z-0 select-none">
-                    Forever
+                    සදාකල්
                   </div>
 
                   <div className="flex items-center gap-4 md:gap-8 justify-center relative z-10 w-full mb-6 mt-4 opacity-70">
@@ -726,12 +723,12 @@ export default function WeddingInvitation() {
                   </div>
 
                   <h2 className="font-cinzel text-3xl md:text-5xl text-theme-900 mb-8 relative z-10 tracking-widest font-bold drop-shadow-sm px-4 leading-[1.4]">
-                    Wait for the <span className="font-playball text-theme-700 italic lowercase tracking-normal text-4xl md:text-7xl ml-2">magic</span>
+                    සුබ <span className="font-playball text-theme-700 tracking-normal text-4xl md:text-6xl ml-2">මොහොත</span> ළඟයි
                   </h2>
 
                   <p className="text-[10px] md:text-[11px] uppercase tracking-[0.5em] text-theme-600 font-bold bg-white/80 backdrop-blur-sm px-8 py-3 rounded-full border border-theme-200/50 inline-flex items-center gap-3 shadow-[0_4px_15px_-5px_rgba(0,0,0,0.05)] relative z-10">
                     <span className="w-1 h-1 rounded-full bg-theme-400 animate-pulse" />
-                    Counting Down
+                    ඉතිරිව ඇති කාලය
                     <span className="w-1 h-1 rounded-full bg-theme-400 animate-pulse" />
                   </p>
                 </motion.div>
@@ -757,10 +754,10 @@ export default function WeddingInvitation() {
                     <div className="flex flex-col items-start gap-4">
                       <div className="flex items-center gap-4">
                         <div className="w-10 h-[2px] bg-theme-500 shadow-[0_0_8px_rgba(192,132,252,0.4)]" />
-                        <span className="text-theme-600 font-bold uppercase tracking-[0.4em] text-[9px] md:text-[11px]">The Venue</span>
+                        <span className="text-theme-600 font-bold uppercase tracking-[0.4em] text-[10px] md:text-[12px]">📍 ස්ථානය</span>
                       </div>
                       <h2 className="font-playball text-[3.5rem] sm:text-[4rem] md:text-[5.5rem] text-theme-900 leading-[1] drop-shadow-sm ml-[-4px]">
-                        Rimakvin River Edge
+                        Crown Regency
                       </h2>
                     </div>
 
@@ -772,22 +769,22 @@ export default function WeddingInvitation() {
                           <MapPin className="w-4 h-4 text-theme-500" />
                         </div>
                         <p className="text-lg md:text-xl text-stone-700 font-cinzel font-medium leading-relaxed tracking-wide">
-                          Resort & Banquet,<br /> Ambalangoda.
+                          Crown Regency,<br /> බදුල්ල.
                         </p>
                       </div>
 
                       <div className="pl-8 space-y-4 pt-4 text-stone-500 text-sm md:text-base tracking-wide font-light leading-relaxed">
-                        We look forward to welcoming you to this beautiful sanctuary to celebrate our special day amidst nature's elegance.
+                        අපගේ ජීවිතයේ මෙම සුවිශේෂී දිනය සමරන්නට ඔබව සාදරයෙන් පිළිගැනීමට අපි ආදරයෙන් බලාපොරොත්තු වෙමු.
                       </div>
                     </div>
 
                     <div className="pt-8 w-full md:w-auto">
                       <button
-                        onClick={() => window.open('https://maps.app.goo.gl/R6SaoWJYNKyhVdXT8', '_blank')}
+                        onClick={() => window.open('https://www.google.com/maps/search/?api=1&query=Crown+Regency+Badulla', '_blank')}
                         className="w-full md:w-auto flex items-center justify-center gap-4 bg-theme-800 text-white px-10 py-5 rounded-full font-bold uppercase tracking-[0.2em] text-[10px] md:text-xs hover:bg-theme-900 hover:shadow-xl hover:shadow-theme-900/20 transition-all duration-300 group"
                       >
                         <MapPin className="w-4 h-4 group-hover:-translate-y-1 transition-transform duration-300" />
-                        Get Directions
+                        මාර්ගය සොයන්න
                       </button>
                     </div>
                   </motion.div>
@@ -804,7 +801,7 @@ export default function WeddingInvitation() {
                     {/* The Maps iframe */}
                     <div className="absolute inset-0 w-full h-full scale-[1.2] group-hover:scale-[1.15] transition-transform duration-[2s]">
                       <iframe
-                        src="https://maps.google.com/maps?q=Rimakvin%20River%20Edge%20Resort%20&%20Banquet,%20Ambalangoda&t=&z=14&ie=UTF8&iwloc=&output=embed"
+                        src="https://maps.google.com/maps?q=Crown%20Regency%2C%20Badulla&t=&z=14&ie=UTF8&iwloc=&output=embed"
                         width="100%"
                         height="100%"
                         style={{ border: 0 }}
@@ -819,7 +816,7 @@ export default function WeddingInvitation() {
                     <div className="absolute inset-x-0 bottom-0 bg-gradient-to-t from-white via-white/80 to-transparent h-32 pointer-events-none z-10 flex items-end justify-center pb-6">
                       <p className="text-[8px] uppercase tracking-widest text-stone-500 font-bold bg-white/90 px-5 py-2 rounded-full shadow-sm backdrop-blur-md inline-flex items-center gap-2">
                         <span className="w-1.5 h-1.5 rounded-full bg-theme-400 animate-pulse" />
-                        View on Map
+                        සිතියමෙහි බලන්න
                       </p>
                     </div>
                   </motion.div>
@@ -841,45 +838,45 @@ export default function WeddingInvitation() {
                   viewport={{ once: true }}
                   className="flex flex-col items-center"
                 >
-                  <p className="text-[10px] md:text-[12px] uppercase tracking-[0.5em] md:tracking-[0.8em] text-theme-300 font-bold mb-6">Will You Join Us?</p>
-                  <h2 className="font-playball text-[3.5rem] sm:text-[4rem] md:text-[5.5rem] text-white mb-6 drop-shadow-md">RSVP</h2>
+                  <p className="text-[10px] md:text-[12px] uppercase tracking-[0.5em] md:tracking-[0.8em] text-theme-300 font-bold mb-6">ඔබ අප හා එක්වනවාද?</p>
+                  <h2 className="font-playball text-4xl sm:text-5xl md:text-6xl text-white mb-6 drop-shadow-md leading-snug">පැමිණීම තහවුරු කරන්න</h2>
                   <div className="flex items-center gap-4 justify-center w-full mb-8 opacity-60">
                     <div className="h-px w-16 md:w-24 bg-gradient-to-r from-transparent to-theme-300" />
                     <div className="w-1.5 h-1.5 rotate-45 bg-white" />
                     <div className="h-px w-16 md:w-24 bg-gradient-to-l from-transparent to-theme-300" />
                   </div>
                   <p className="text-stone-300 text-sm md:text-base max-w-md mx-auto leading-relaxed mb-16 tracking-wide font-light">
-                    We would be absolutely thrilled to celebrate with you. Kindly respond by the end of March.
+                    මෙම සතුට ඔබ සමඟ බෙදාගැනීමට අපි ඉතා කැමැත්තෙමු. කරුණාකර හැකි ඉක්මනින් ඔබගේ පැමිණීම අපට දන්වන්න.
                   </p>
 
                   {/* Premium RSVP Form */}
                   <div className="w-full bg-white/5 backdrop-blur-md p-6 sm:p-8 md:p-12 rounded-[2rem] border border-white/10 shadow-[0_20px_50px_-10px_rgba(0,0,0,0.5)]">
                     <form className="space-y-8 text-left" onSubmit={(e) => { e.preventDefault(); handleSubmit("rsvp", rsvpData); }}>
                       <div className="space-y-3">
-                        <label className="text-[8px] md:text-[10px] uppercase tracking-[0.3em] font-bold text-theme-200 ml-2">Full Name</label>
+                        <label className="text-[8px] md:text-[10px] uppercase tracking-[0.3em] font-bold text-theme-200 ml-2">සම්පූර්ණ නම</label>
                         <input
                           type="text"
                           required
                           value={rsvpData.name}
                           onChange={(e) => setRsvpData({ ...rsvpData, name: e.target.value })}
-                          placeholder="Your Name"
+                          placeholder="ඔබගේ නම"
                           className="w-full bg-transparent border-b border-white/20 px-2 py-3 text-white placeholder:text-white/30 focus:outline-none focus:border-theme-300 transition-colors font-cinzel text-lg md:text-xl tracking-wide"
                         />
                       </div>
 
                       <div className="space-y-3">
-                        <label className="text-[8px] md:text-[10px] uppercase tracking-[0.3em] font-bold text-theme-200 ml-2">Guests</label>
+                        <label className="text-[8px] md:text-[10px] uppercase tracking-[0.3em] font-bold text-theme-200 ml-2">අමුත්තන් ගණන</label>
                         <div className="relative">
                           <select
                             value={rsvpData.guests}
                             onChange={(e) => setRsvpData({ ...rsvpData, guests: e.target.value })}
                             className="w-full bg-transparent border-b border-white/20 px-2 py-3 text-white focus:outline-none focus:border-theme-300 transition-colors font-cinzel text-lg md:text-xl tracking-wide appearance-none cursor-pointer"
                           >
-                            <option value="1" className="bg-[#18181B] text-white">1 Guest (Just Me)</option>
-                            <option value="2" className="bg-[#18181B] text-white">2 Guests</option>
-                            <option value="3" className="bg-[#18181B] text-white">3 Guests</option>
-                            <option value="4" className="bg-[#18181B] text-white">4 Guests</option>
-                            <option value="0" className="bg-[#18181B] text-theme-300">Regretfully Decline</option>
+                            <option value="1" className="bg-[#18181B] text-white">1 (මම පමණයි)</option>
+                            <option value="2" className="bg-[#18181B] text-white">2 දෙනෙක්</option>
+                            <option value="3" className="bg-[#18181B] text-white">3 දෙනෙක්</option>
+                            <option value="4" className="bg-[#18181B] text-white">4 දෙනෙක්</option>
+                            <option value="0" className="bg-[#18181B] text-theme-300">කණගාටුයි, පැමිණිය නොහැක</option>
                           </select>
                           <div className="absolute right-4 top-1/2 -translate-y-1/2 pointer-events-none">
                             <div className="w-2 h-2 border-r border-b border-theme-300 rotate-45 transform -translate-y-[25%]" />
@@ -888,12 +885,12 @@ export default function WeddingInvitation() {
                       </div>
 
                       <div className="space-y-3">
-                        <label className="text-[8px] md:text-[10px] uppercase tracking-[0.3em] font-bold text-theme-200 ml-2">Dietary Notes</label>
+                        <label className="text-[8px] md:text-[10px] uppercase tracking-[0.3em] font-bold text-theme-200 ml-2">ආහාර පිළිබඳ සටහන්</label>
                         <input
                           type="text"
                           value={rsvpData.dietary}
                           onChange={(e) => setRsvpData({ ...rsvpData, dietary: e.target.value })}
-                          placeholder="Allergies, Vegan, etc."
+                          placeholder="නිර්මාංශ, ආසාත්මිකතා ආදිය"
                           className="w-full bg-transparent border-b border-white/20 px-2 py-3 text-white placeholder:text-white/30 focus:outline-none focus:border-theme-300 transition-colors font-cinzel text-lg md:text-xl tracking-wide"
                         />
                       </div>
@@ -903,7 +900,7 @@ export default function WeddingInvitation() {
                           disabled={isSubmitting}
                           className="w-full bg-theme-200 text-stone-900 py-5 rounded-full font-bold uppercase tracking-[0.3em] text-[10px] md:text-sm hover:bg-white hover:shadow-[0_0_30px_rgba(255,255,255,0.2)] disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-300 group inline-flex justify-center items-center gap-4"
                         >
-                          {isSubmitting ? "Sending..." : (submitStatus === "rsvp_success" ? "Thank You!" : "Send RSVP")}
+                          {isSubmitting ? "යවමින්..." : (submitStatus === "rsvp_success" ? "ස්තූතියි!" : "තහවුරු කරන්න")}
                         </button>
                       </div>
                     </form>
@@ -931,11 +928,11 @@ export default function WeddingInvitation() {
                       <Sparkles className="w-8 h-8 text-theme-500" />
                     </div>
 
-                    <h2 className="font-playball text-[3.5rem] sm:text-[4rem] md:text-[5.5rem] text-theme-800 mb-6 drop-shadow-sm leading-none">Best Wishes</h2>
+                    <h2 className="font-playball text-[3rem] sm:text-[3.5rem] md:text-[4.5rem] text-theme-800 mb-6 drop-shadow-sm leading-tight">සුබ පැතුම්</h2>
                     <div className="h-px w-24 bg-gradient-to-r from-transparent via-theme-400 to-transparent mb-8" />
 
                     <p className="text-stone-500 text-sm md:text-lg leading-relaxed max-w-xl mx-auto mb-16 font-light tracking-wide px-4">
-                      Your presence at our wedding is the greatest gift of all. However, if you wish to honor us with a message, we would be delighted to read it!
+                      අපගේ විවාහ මංගල්‍යයට ඔබගේ පැමිණීමම අපට ලැබෙන උතුම්ම තෑග්ගයි. එසේ වුවද, ඔබගේ සුබ පැතුමක් අප වෙත එවන්නේ නම් එය කියවීමට අපි ඉතා සතුටු වෙමු!
                     </p>
 
                     {/* Premium Wishing Form */}
@@ -945,24 +942,24 @@ export default function WeddingInvitation() {
 
                       <form className="space-y-8 text-left relative z-10" onSubmit={(e) => { e.preventDefault(); handleSubmit("wish", wishData); }}>
                         <div className="space-y-3">
-                          <label className="text-[7px] md:text-[9px] uppercase tracking-[0.4em] font-bold text-stone-400 ml-2">Your Name</label>
+                          <label className="text-[7px] md:text-[9px] uppercase tracking-[0.4em] font-bold text-stone-400 ml-2">ඔබගේ නම</label>
                           <input
                             type="text"
                             required
                             value={wishData.name}
                             onChange={(e) => setWishData({ ...wishData, name: e.target.value })}
-                            placeholder="John Doe"
+                            placeholder="නම"
                             className="w-full bg-stone-50/50 border-b border-theme-200 px-4 py-4 text-theme-900 placeholder:text-stone-300 focus:outline-none focus:border-theme-400 focus:bg-white transition-all font-cinzel text-lg tracking-wide rounded-t-lg"
                           />
                         </div>
                         <div className="space-y-3">
-                          <label className="text-[7px] md:text-[9px] uppercase tracking-[0.4em] font-bold text-stone-400 ml-2">Your Message</label>
+                          <label className="text-[7px] md:text-[9px] uppercase tracking-[0.4em] font-bold text-stone-400 ml-2">ඔබගේ පණිවිඩය</label>
                           <textarea
                             rows={4}
                             required
                             value={wishData.message}
                             onChange={(e) => setWishData({ ...wishData, message: e.target.value })}
-                            placeholder="Wishing you a lifetime of happiness..."
+                            placeholder="ඔබ දෙදෙනාට දිවි ඇති තෙක් සතුට පතමි..."
                             className="w-full bg-stone-50/50 border-b border-theme-200 px-4 py-4 text-theme-900 placeholder:text-stone-300 focus:outline-none focus:border-theme-400 focus:bg-white transition-all font-cinzel text-lg tracking-wide resize-none rounded-t-lg"
                           />
                         </div>
@@ -971,7 +968,7 @@ export default function WeddingInvitation() {
                             disabled={isSubmitting}
                             className="bg-theme-800 text-white px-12 py-5 rounded-full font-bold uppercase tracking-[0.3em] text-[10px] hover:bg-theme-900 hover:shadow-xl hover:shadow-theme-900/20 disabled:opacity-50 disabled:cursor-not-allowed transition-all duration-300 group/btn inline-flex items-center gap-4"
                           >
-                            {isSubmitting ? "Sending..." : (submitStatus === "wish_success" ? "Wishes Sent!" : "Send Wishes")}
+                            {isSubmitting ? "යවමින්..." : (submitStatus === "wish_success" ? "සුබ පැතුම් යැව්වා!" : "සුබ පැතුම් යවන්න")}
                           </button>
                         </div>
                       </form>
@@ -979,10 +976,10 @@ export default function WeddingInvitation() {
 
                     <div className="mt-32 md:mt-48 space-y-6 flex flex-col items-center relative w-full">
                       <div className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 font-playball text-[22vw] md:text-[220px] text-theme-100/40 whitespace-nowrap pointer-events-none z-0 select-none">
-                        Thank You
+                        ස්තූතියි
                       </div>
-                      <p className="text-[9px] md:text-[11px] uppercase tracking-[0.8em] text-theme-600 font-bold relative z-10 bg-[#FFFFFF] px-6 py-2 rounded-full border border-theme-100/50 shadow-sm">With Love</p>
-                      <h3 className="font-playball text-[3.2rem] sm:text-6xl md:text-8xl text-theme-900 relative z-10 drop-shadow-sm px-4 pt-4 leading-none">Kavindu & Sanduni</h3>
+                      <p className="text-[9px] md:text-[11px] uppercase tracking-[0.8em] text-theme-600 font-bold relative z-10 bg-[#FFFFFF] px-6 py-2 rounded-full border border-theme-100/50 shadow-sm">ආදරයෙන්</p>
+                      <h3 className="font-playball text-[3.2rem] sm:text-6xl md:text-8xl text-theme-900 relative z-10 drop-shadow-sm px-4 pt-4 leading-tight">මිනාල් & ඕෂදි</h3>
 
                       <motion.img
                         initial={{ opacity: 0, y: 24, scale: 0.95 }}
@@ -1001,7 +998,7 @@ export default function WeddingInvitation() {
               {/* Footer */}
               <footer className="py-20 border-t border-theme-200/30 text-center relative z-10 space-y-6">
                 <p className="text-[9px] md:text-[11px] uppercase tracking-[0.5em] text-stone-500 font-bold">
-                  © 2027 Kavindu & Sanduni. All rights reserved.
+                  © 2027 මිනාල් & ඕෂදි. සියලු හිමිකම් ඇවිරිණි.
                 </p>
 
                 <div className="flex flex-col items-center gap-2 pt-8">
@@ -1012,7 +1009,7 @@ export default function WeddingInvitation() {
                     className="group flex flex-col items-center"
                   >
                     <span className="text-[8px] md:text-[10px] uppercase tracking-[0.4em] text-stone-400 font-bold group-hover:text-theme-600 transition-colors">
-                      Design by
+                      නිර්මාණය
                     </span>
                     <span className="font-playball text-2xl md:text-3xl text-theme-800 group-hover:scale-110 transition-transform duration-500">
                       invitemint
