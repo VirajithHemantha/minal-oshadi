@@ -1,6 +1,7 @@
 import React, { useEffect, useState } from "react";
 import { motion, AnimatePresence } from "framer-motion";
 import { Sparkles, MapPin, Calendar, Clock } from "lucide-react";
+import type { Guest } from "./guest";
 
 /**
  * Template: Lavender Orchid
@@ -201,15 +202,15 @@ function CountdownTimer() {
   );
 }
 
-const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwPF232Meqv4P56WQku65d5dlJgzU5wz799BJkanXfcSqkjbgd7N54Xrs19Ux619qS9/exec";
+const SCRIPT_URL = "https://script.google.com/macros/s/AKfycbxGofdtw-hTEv6umc98p-nVuXsaKUgYfesOXNi-Omz0SH9Jz5KdnyXbWHoMUSoCHAhe/exec";
 
-export default function WeddingInvitation() {
+export default function WeddingInvitation({ guest = null }: { guest?: Guest | null }) {
   const [isOpened, setIsOpened] = useState(false);
   const [isLowPerformanceMode, setIsLowPerformanceMode] = useState(false);
   const audioRef = React.useRef<HTMLAudioElement | null>(null);
 
   // Form State
-  const [rsvpData, setRsvpData] = useState({ name: "", guests: "1", dietary: "" });
+  const [rsvpData, setRsvpData] = useState({ name: guest?.name ?? "", guests: "1", dietary: "" });
   const [wishData, setWishData] = useState({ name: "", message: "" });
   const [isSubmitting, setIsSubmitting] = useState(false);
   const [submitStatus, setSubmitStatus] = useState<null | "rsvp_success" | "wish_success" | "error">(null);
@@ -391,7 +392,7 @@ export default function WeddingInvitation() {
                 </span>
                 <div className="w-10 h-[1.5px] bg-gradient-to-r from-purple-300 via-fuchsia-300 to-violet-300 group-hover:w-20 transition-all duration-500" />
                 <span className="text-[10px] uppercase tracking-[0.4em] font-bold text-stone-400 animate-pulse">
-                  විවෘත කිරීමට ස්පර්ශ කරන්න
+                  විවෘත කිරීමට ක්ලික් කරන්න
                 </span>
               </motion.button>
             </motion.div>
@@ -543,8 +544,13 @@ export default function WeddingInvitation() {
                     </div>
 
                     {/* Invitation line */}
+                    {guest && (
+                      <p className="font-playball text-2xl md:text-4xl text-theme-700 leading-snug mb-4 md:mb-5 px-2">
+                        {guest.prefix.si(guest.name)}
+                      </p>
+                    )}
                     <p className="font-serif italic text-lg md:text-2xl text-stone-600 leading-relaxed tracking-wide">
-                      අපගේ විවාහ මංගල්‍යයට ඔබට
+                      {guest ? `${guest.address.si} අපගේ විවාහ මංගල්‍යයට` : "අපගේ විවාහ මංගල්‍යයට ඔබට"}
                       <br />
                       <span className="not-italic font-cinzel text-[11px] md:text-sm uppercase tracking-[0.5em] text-theme-600 font-semibold inline-block mt-2 md:mt-3 pl-[0.5em]">
                         ගෞරවයෙන් ආරාධනා කරමු
